@@ -1,0 +1,10 @@
+{
+  "id": "e2e-dotfiles-hello",
+  "name": "Dotfiles hello",
+  "description": "Shows a test status line item.",
+  "version": "0.1.0",
+  "sdk": ">=2",
+  "category": "workflow",
+  "permissions": [],
+  "requires": []
+}
